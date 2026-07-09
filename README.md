@@ -2,8 +2,6 @@ II Pétales — Admin Panel
 The admin dashboard manages orders for the II Pétales site.
 Admin login page:
 https://jmie2713.github.io/II-PETALES/admin/login.html
-(replace with your actual URL once deployed)
-Login credentials (demo account):
 
 Email: 2petalesadmin@gmail.com
 Password: hatethatimadeyouloveme
