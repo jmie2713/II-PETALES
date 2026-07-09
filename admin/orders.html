@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>II Pétales - Admin Orders</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-admin-page="orders">
+
+  <nav id="admin-sidebar" class="admin-sidebar">
+    <div class="admin-login-brand">
+      <span class="admin-login-logo">II Pétales</span>
+      <span class="admin-login-tag">Admin</span>
+    </div>
+    <ul class="admin-sidebar-links">
+      <li><a href="dashboard.html" data-page="dashboard">Dashboard</a></li>
+      <li><a href="orders.html" data-page="orders">Orders</a></li>
+      <li><a href="activity.html" data-page="activity">Activity</a></li>
+    </ul>
+    <button type="button" id="admin-logout-btn" class="btn-secondary admin-sidebar-logout">Log Out</button>
+  </nav>
+
+  <main class="admin-main">
+    <div class="admin-container">
+
+      <h1 class="admin-page-title">Orders</h1>
+
+      <div class="orders-filters">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="new">New</button>
+        <button type="button" class="filter-btn" data-filter="preparing">Preparing</button>
+        <button type="button" class="filter-btn" data-filter="out-for-delivery">Out for Delivery</button>
+        <button type="button" class="filter-btn" data-filter="delivered">Delivered</button>
+      </div>
+
+      <p id="orders-loading" class="orders-status-message">Loading orders...</p>
+      <p id="orders-error" class="checkout-error hidden"></p>
+      <p id="orders-empty" class="orders-status-message hidden"></p>
+
+      <div class="orders-table-wrapper">
+        <table class="orders-table">
+          <thead>
+            <tr>
+              <th>Order Date</th>
+              <th>Customer</th>
+              <th>Items</th>
+              <th>Total</th>
+              <th>Delivery Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="orders-table-body"></tbody>
+        </table>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="../js/order-data.js" defer></script>
+  <script src="../js/admin.js" defer></script>
+</body>
+</html>

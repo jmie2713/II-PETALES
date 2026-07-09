@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>II Pétales - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       Header / Nav
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">II Pétales</a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="team.html">Team</a></li>
+        </ul>
+        <div class="nav-account-wrapper">
+          <button type="button" id="nav-account-trigger" class="nav-account"><svg class="icon-account" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.6" r="4.2"/><path d="M4 21c0-4.42 3.58-8 8-8s8 3.58 8 8z"/></svg> Login / Sign Up</button>
+          <div id="nav-account-logged-in" class="nav-account-logged-in hidden">
+            <img id="nav-account-avatar" class="nav-account-avatar hidden" src="" alt="">
+            <span id="nav-account-email" class="nav-account-email"></span>
+            <button type="button" id="nav-logout-btn" class="nav-account-logout">Log Out</button>
+          </div>
+        </div>
+        <span id="nav-clock" class="nav-clock"><span class="nav-clock-date"></span><span class="nav-clock-sep"> · </span><span class="nav-clock-time"></span></span>
+        <a href="cart.html" class="cart-link" aria-label="View cart">
+          <svg class="icon-cart" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="2.5" width="3.2" height="1.6" transform="rotate(15 3.1 3.3)"/><polygon points="4.8,5.2 21,5.2 18.6,13 7.6,13"/><circle cx="9.2" cy="18.5" r="1.7"/><circle cx="17" cy="18.5" r="1.7"/></svg>
+          <span class="cart-count">[0]</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==========================================================================
+         Hero
+         ========================================================================== -->
+    <section class="hero">
+      <svg class="deco-corner deco-corner--tl" viewBox="0 0 80 80" aria-hidden="true" focusable="false">
+        <path d="M6 74 L34 46" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <ellipse cx="18" cy="58" rx="10" ry="5" fill="currentColor" transform="rotate(-45 18 58)"/>
+        <ellipse cx="30" cy="46" rx="8" ry="4" fill="currentColor" transform="rotate(-45 30 46)"/>
+        <circle cx="36" cy="40" r="4" fill="currentColor"/>
+      </svg>
+      <svg class="deco-corner deco-corner--br" viewBox="0 0 80 80" aria-hidden="true" focusable="false">
+        <path d="M6 74 L34 46" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <ellipse cx="18" cy="58" rx="10" ry="5" fill="currentColor" transform="rotate(-45 18 58)"/>
+        <ellipse cx="30" cy="46" rx="8" ry="4" fill="currentColor" transform="rotate(-45 30 46)"/>
+        <circle cx="36" cy="40" r="4" fill="currentColor"/>
+      </svg>
+      <div class="container">
+        <h1>II Pétales</h1>
+        <p class="tagline">Deux Pétales, D'Innombrables Histoires<br>Two Petals, Countless Stories</p>
+        <a href="shop.html" class="btn">Shop now</a>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Welcome blurb
+         ========================================================================== -->
+    <section class="welcome">
+      <svg class="deco-watermark" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+        <g fill="currentColor">
+          <ellipse cx="100" cy="60" rx="22" ry="40"/>
+          <ellipse cx="100" cy="60" rx="22" ry="40" transform="rotate(60 100 100)"/>
+          <ellipse cx="100" cy="60" rx="22" ry="40" transform="rotate(120 100 100)"/>
+          <ellipse cx="100" cy="60" rx="22" ry="40" transform="rotate(180 100 100)"/>
+          <ellipse cx="100" cy="60" rx="22" ry="40" transform="rotate(240 100 100)"/>
+          <ellipse cx="100" cy="60" rx="22" ry="40" transform="rotate(300 100 100)"/>
+          <circle cx="100" cy="100" r="14"/>
+        </g>
+      </svg>
+      <div class="container">
+        <h2>Welcome to II Pétales</h2>
+        <p>Inspired by the French appreciation for beauty, romance, and the art of celebration, II Pétales brings together elegant floral arrangements and delightful cakes. The perfect pairing to celebrate every occasion, from birthdays and anniversaries to graduations, weddings, and everyday milestones.</p>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Featured bouquets
+         ========================================================================== -->
+    <section class="featured">
+      <div class="container">
+        <svg class="deco-sprig deco-sprig--above" viewBox="0 0 60 24" aria-hidden="true" focusable="false">
+          <path d="M2 12h20M38 12h20" stroke="currentColor" stroke-width="1" fill="none"/>
+          <ellipse cx="30" cy="12" rx="5" ry="3.2" fill="currentColor"/>
+          <ellipse cx="24" cy="8" rx="4" ry="2.6" fill="currentColor" transform="rotate(-25 24 8)"/>
+          <ellipse cx="36" cy="8" rx="4" ry="2.6" fill="currentColor" transform="rotate(25 36 8)"/>
+          <ellipse cx="24" cy="16" rx="4" ry="2.6" fill="currentColor" transform="rotate(25 24 16)"/>
+          <ellipse cx="36" cy="16" rx="4" ry="2.6" fill="currentColor" transform="rotate(-25 36 16)"/>
+        </svg>
+        <h2>Featured Favorites</h2>
+        <div class="product-grid">
+
+          <div class="product-card">
+            <div class="product-image-wrap">
+              <img src="images/bright-beginnings-bouquet.jpeg" alt="Bright Beginnings Bouquet" class="product-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="product-image-placeholder" style="display:none;">Bright Beginnings Bouquet</div>
+            </div>
+            <span class="product-category">Flower &middot; Graduation</span>
+            <h3>Bright Beginnings Bouquet</h3>
+            <p class="product-price-line"><span class="product-price">$42.00</span></p>
+            <a href="product.html?id=1">View</a>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-wrap">
+              <img src="images/rouge-romance-bouquet.jpeg" alt="Rouge Romance Bouquet" class="product-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="product-image-placeholder" style="display:none;">Rouge Romance Bouquet</div>
+            </div>
+            <span class="product-category">Flower &middot; Valentine's Day</span>
+            <h3>Rouge Romance Bouquet</h3>
+            <p class="product-price-line"><span class="product-price">$55.00</span></p>
+            <a href="product.html?id=4">View</a>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-wrap">
+              <img src="images/blush-garden-bouquet.jpeg" alt="Blush Garden Bouquet" class="product-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="product-image-placeholder" style="display:none;">Blush Garden Bouquet</div>
+            </div>
+            <span class="product-category">Flower &middot; Weddings</span>
+            <h3>Blush Garden Bouquet</h3>
+            <p class="product-price-line"><span class="product-price">$68.00</span></p>
+            <a href="product.html?id=7">View</a>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-wrap">
+              <img src="images/seasonal-charm-bouquet.jpeg" alt="Seasonal Charm Bouquet" class="product-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="product-image-placeholder" style="display:none;">Seasonal Charm Bouquet</div>
+            </div>
+            <span class="product-category">Flower &middot; Special Occasions</span>
+            <h3>Seasonal Charm Bouquet</h3>
+            <p class="product-price-line"><span class="product-price">$45.00</span></p>
+            <a href="product.html?id=10">View</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         About teaser
+         ========================================================================== -->
+    <section class="about-teaser">
+      <div class="container">
+        <p>Every bouquet and cake we create is rooted in a love for beauty, romance, and celebration. <a href="about.html">Read our story</a></p>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Delivery info strip
+         ========================================================================== -->
+    <section class="delivery-strip">
+      <div class="container">
+        <p>Fresh flowers and cakes, delivered with care.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       Footer
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="team.html">Team</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact</h3>
+          <ul>
+            <li>Ground Floor Shoplot, Saradise Commercial Centre, Jalan Stutong, 93350 Kuching, Sarawak, Malaysia</li>
+            <li>082-512 345</li>
+            <li>2petalesadmin@gmail.com</li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h3>Newsletter</h3>
+          <p>Join us for seasonal blooms, sweet treats, and the occasional story.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email" aria-label="Email address" required>
+            <button type="submit" class="btn">Sign up</button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>II Pétales. Two petals, countless stories.</p>
+
+        <div class="footer-legal">
+          <p>© <span id="footer-year">2026</span> II Pétales</p>
+          <p>Created by Muhammad Farihin Bin Sazali and Melonia Lineri Loganathan</p>
+          <p class="footer-disclaimer">Disclaimer: This website was made to fulfill the requirements of the IMD318 Group Assignment. The website was created with the help of Supabase, Google OAuth, and Resend.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       Login / Sign Up modal
+       ========================================================================== -->
+  <div id="auth-modal-overlay" class="modal-overlay hidden">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button type="button" id="auth-modal-close" class="modal-close" aria-label="Close">&times;</button>
+
+      <div class="auth-modal-tabs">
+        <button type="button" class="auth-tab active" data-mode="login">Log In</button>
+        <button type="button" class="auth-tab" data-mode="signup">Sign Up</button>
+      </div>
+
+      <div class="auth-modal-social">
+        <button type="button" id="google-signin-btn" class="google-btn">
+          <svg class="google-icon" viewBox="0 0 18 18" aria-hidden="true">
+            <path fill="#4285F4" d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.717v2.258h2.908c1.702-1.567 2.684-3.874 2.684-6.615z"/>
+            <path fill="#34A853" d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332C2.438 15.983 5.482 18 9 18z"/>
+            <path fill="#FBBC05" d="M3.964 10.71c-.18-.54-.282-1.117-.282-1.71s.102-1.17.282-1.71V4.958H.957C.347 6.173 0 7.548 0 9s.348 2.827.957 4.042l3.007-2.332z"/>
+            <path fill="#EA4335" d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0 5.482 0 2.438 2.017.957 4.958L3.964 7.29C4.672 5.163 6.656 3.58 9 3.58z"/>
+          </svg>
+          <span>Continue with Google</span>
+        </button>
+        <div class="auth-divider"><span>or</span></div>
+      </div>
+
+      <p id="auth-modal-error" class="checkout-error hidden"></p>
+      <p id="auth-modal-notice" class="auth-modal-notice hidden"></p>
+
+      <form id="auth-modal-form" class="auth-form" data-mode="login">
+        <div>
+          <label for="auth-email">Email</label>
+          <input type="email" id="auth-email" name="email" required>
+        </div>
+        <div>
+          <label for="auth-password">Password</label>
+          <input type="password" id="auth-password" name="password" required minlength="6">
+        </div>
+        <button type="submit" id="auth-modal-submit" class="btn btn-full">Log In</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="js/order-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>II Pétales - Order Detail</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-admin-page="orders">
+
+  <nav id="admin-sidebar" class="admin-sidebar">
+    <div class="admin-login-brand">
+      <span class="admin-login-logo">II Pétales</span>
+      <span class="admin-login-tag">Admin</span>
+    </div>
+    <ul class="admin-sidebar-links">
+      <li><a href="dashboard.html" data-page="dashboard">Dashboard</a></li>
+      <li><a href="orders.html" data-page="orders">Orders</a></li>
+      <li><a href="activity.html" data-page="activity">Activity</a></li>
+    </ul>
+    <button type="button" id="admin-logout-btn" class="btn-secondary admin-sidebar-logout">Log Out</button>
+  </nav>
+
+  <main class="admin-main">
+    <div class="admin-container">
+
+      <h1 class="admin-page-title">Order Detail</h1>
+
+      <a href="orders.html" class="back-to-shop">&larr; Back to Orders</a>
+
+      <p id="order-detail-loading" class="orders-status-message">Loading order...</p>
+      <p id="order-detail-error" class="checkout-error hidden"></p>
+      <p id="order-detail-not-found" class="orders-status-message hidden">Order not found.</p>
+
+      <div id="order-detail-content" class="hidden">
+
+        <section class="dashboard-recent">
+          <h2>Order Details</h2>
+          <div class="detail-grid">
+            <div class="detail-field">
+              <label>Order ID</label>
+              <div class="detail-value" id="detail-order-id"></div>
+            </div>
+            <div class="detail-field">
+              <label>Date Placed</label>
+              <div class="detail-value" id="detail-created-at"></div>
+            </div>
+            <div class="detail-field">
+              <label>Status</label>
+              <select id="detail-status-select" class="status-select"></select>
+            </div>
+          </div>
+        </section>
+
+        <section class="dashboard-recent">
+          <h2>Customer</h2>
+          <div class="detail-grid">
+            <div class="detail-field">
+              <label>Name</label>
+              <div class="detail-value" id="detail-customer-name"></div>
+            </div>
+            <div class="detail-field">
+              <label>Email</label>
+              <div class="detail-value" id="detail-customer-email"></div>
+            </div>
+            <div class="detail-field">
+              <label>Phone</label>
+              <div class="detail-value" id="detail-customer-phone"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="dashboard-recent">
+          <h2>Delivery</h2>
+          <div class="detail-grid">
+            <div class="detail-field">
+              <label>Address</label>
+              <div class="detail-value" id="detail-delivery-address"></div>
+            </div>
+            <div class="detail-field">
+              <label>Delivery Date</label>
+              <div class="detail-value" id="detail-delivery-date"></div>
+            </div>
+            <div class="detail-field">
+              <label>Gift Notes</label>
+              <div class="detail-value" id="detail-delivery-notes"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="dashboard-recent">
+          <h2>Items</h2>
+          <div class="orders-table-wrapper">
+            <table class="orders-table">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Unit Price</th>
+                  <th>Qty</th>
+                  <th>Line Total</th>
+                </tr>
+              </thead>
+              <tbody id="detail-items-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="dashboard-recent">
+          <h2>Order Summary</h2>
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="detail-subtotal"></span>
+          </div>
+          <div class="summary-row">
+            <span>Delivery Fee</span>
+            <span id="detail-delivery-fee"></span>
+          </div>
+          <div class="summary-row summary-total">
+            <span>Total</span>
+            <span id="detail-total"></span>
+          </div>
+        </section>
+
+      </div>
+
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="../js/order-data.js" defer></script>
+  <script src="../js/admin.js" defer></script>
+</body>
+</html>

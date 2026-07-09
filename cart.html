@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>II Pétales - Your Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       Header / Nav
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">II Pétales</a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="team.html">Team</a></li>
+        </ul>
+        <div class="nav-account-wrapper">
+          <button type="button" id="nav-account-trigger" class="nav-account"><svg class="icon-account" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.6" r="4.2"/><path d="M4 21c0-4.42 3.58-8 8-8s8 3.58 8 8z"/></svg> Login / Sign Up</button>
+          <div id="nav-account-logged-in" class="nav-account-logged-in hidden">
+            <img id="nav-account-avatar" class="nav-account-avatar hidden" src="" alt="">
+            <span id="nav-account-email" class="nav-account-email"></span>
+            <button type="button" id="nav-logout-btn" class="nav-account-logout">Log Out</button>
+          </div>
+        </div>
+        <span id="nav-clock" class="nav-clock"><span class="nav-clock-date"></span><span class="nav-clock-sep"> · </span><span class="nav-clock-time"></span></span>
+        <a href="cart.html" class="cart-link" aria-label="View cart">
+          <svg class="icon-cart" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="2.5" width="3.2" height="1.6" transform="rotate(15 3.1 3.3)"/><polygon points="4.8,5.2 21,5.2 18.6,13 7.6,13"/><circle cx="9.2" cy="18.5" r="1.7"/><circle cx="17" cy="18.5" r="1.7"/></svg>
+          <span class="cart-count">[0]</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==========================================================================
+         Page banner
+         ========================================================================== -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Your Cart</h1>
+        <p>Review your bouquets before checking out.</p>
+        <svg class="deco-sprig deco-sprig--below" viewBox="0 0 60 24" aria-hidden="true" focusable="false">
+          <path d="M2 12h20M38 12h20" stroke="currentColor" stroke-width="1" fill="none"/>
+          <ellipse cx="30" cy="12" rx="5" ry="3.2" fill="currentColor"/>
+          <ellipse cx="24" cy="8" rx="4" ry="2.6" fill="currentColor" transform="rotate(-25 24 8)"/>
+          <ellipse cx="36" cy="8" rx="4" ry="2.6" fill="currentColor" transform="rotate(25 36 8)"/>
+          <ellipse cx="24" cy="16" rx="4" ry="2.6" fill="currentColor" transform="rotate(25 24 16)"/>
+          <ellipse cx="36" cy="16" rx="4" ry="2.6" fill="currentColor" transform="rotate(-25 36 16)"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Cart items + summary
+         ========================================================================== -->
+    <section class="cart-section">
+      <div class="container">
+
+        <div id="cart-view" class="cart-grid">
+
+          <div class="cart-items" id="cart-items"></div>
+
+          <aside class="cart-summary">
+            <h2>Order Summary</h2>
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="cart-subtotal">$0.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Delivery</span>
+              <span id="cart-delivery">$0.00</span>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Total</span>
+              <span id="cart-total">$0.00</span>
+            </div>
+            <button type="button" id="checkout-btn" class="btn btn-full">Proceed to Checkout</button>
+            <p class="checkout-note">No account needed. Checkout as a guest.</p>
+          </aside>
+
+        </div>
+
+        <div id="checkout-view" class="checkout-view hidden">
+          <h2>Checkout</h2>
+          <p id="checkout-error" class="checkout-error hidden"></p>
+
+          <form id="checkout-form" class="checkout-form">
+            <div>
+              <label for="checkout-name">Full Name</label>
+              <input type="text" id="checkout-name" name="name" required>
+            </div>
+            <div>
+              <label for="checkout-email">Email</label>
+              <input type="email" id="checkout-email" name="email" required>
+            </div>
+            <div>
+              <label for="checkout-phone">Phone (optional)</label>
+              <input type="tel" id="checkout-phone" name="phone">
+            </div>
+            <div>
+              <label for="checkout-address">Delivery Address</label>
+              <input type="text" id="checkout-address" name="address" required>
+            </div>
+            <div>
+              <label for="checkout-date">Delivery Date</label>
+              <input type="date" id="checkout-date" name="date" required>
+            </div>
+            <div>
+              <label for="checkout-notes">Delivery Notes (optional)</label>
+              <textarea id="checkout-notes" name="notes"></textarea>
+            </div>
+
+            <div class="checkout-summary">
+              <span>Total</span>
+              <span id="checkout-total">$0.00</span>
+            </div>
+
+            <div class="checkout-actions">
+              <button type="button" id="checkout-back-btn" class="btn-secondary">Back to Cart</button>
+              <button type="submit" id="checkout-submit-btn" class="btn">Place Order</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="confirmation-view" class="confirmation-view hidden">
+          <h2>Thank you! Your order is confirmed.</h2>
+          <p>Order ID: <strong id="confirmation-order-id"></strong></p>
+          <p>Delivery Date: <strong id="confirmation-date"></strong></p>
+          <ul class="confirmation-items" id="confirmation-items"></ul>
+          <a href="shop.html" class="btn">Continue Shopping</a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       Footer
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="team.html">Team</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact</h3>
+          <ul>
+            <li>Ground Floor Shoplot, Saradise Commercial Centre, Jalan Stutong, 93350 Kuching, Sarawak, Malaysia</li>
+            <li>082-512 345</li>
+            <li>2petalesadmin@gmail.com</li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h3>Newsletter</h3>
+          <p>Join us for seasonal blooms, sweet treats, and the occasional story.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email" aria-label="Email address" required>
+            <button type="submit" class="btn">Sign up</button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>II Pétales. Two petals, countless stories.</p>
+
+        <div class="footer-legal">
+          <p>© <span id="footer-year">2026</span> II Pétales</p>
+          <p>Created by Muhammad Farihin Bin Sazali and Melonia Lineri Loganathan</p>
+          <p class="footer-disclaimer">Disclaimer: This website was made to fulfill the requirements of the IMD318 Group Assignment. The website was created with the help of Supabase, Google OAuth, and Resend.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       Login / Sign Up modal
+       ========================================================================== -->
+  <div id="auth-modal-overlay" class="modal-overlay hidden">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button type="button" id="auth-modal-close" class="modal-close" aria-label="Close">&times;</button>
+
+      <div class="auth-modal-tabs">
+        <button type="button" class="auth-tab active" data-mode="login">Log In</button>
+        <button type="button" class="auth-tab" data-mode="signup">Sign Up</button>
+      </div>
+
+      <div class="auth-modal-social">
+        <button type="button" id="google-signin-btn" class="google-btn">
+          <svg class="google-icon" viewBox="0 0 18 18" aria-hidden="true">
+            <path fill="#4285F4" d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.717v2.258h2.908c1.702-1.567 2.684-3.874 2.684-6.615z"/>
+            <path fill="#34A853" d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332C2.438 15.983 5.482 18 9 18z"/>
+            <path fill="#FBBC05" d="M3.964 10.71c-.18-.54-.282-1.117-.282-1.71s.102-1.17.282-1.71V4.958H.957C.347 6.173 0 7.548 0 9s.348 2.827.957 4.042l3.007-2.332z"/>
+            <path fill="#EA4335" d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0 5.482 0 2.438 2.017.957 4.958L3.964 7.29C4.672 5.163 6.656 3.58 9 3.58z"/>
+          </svg>
+          <span>Continue with Google</span>
+        </button>
+        <div class="auth-divider"><span>or</span></div>
+      </div>
+
+      <p id="auth-modal-error" class="checkout-error hidden"></p>
+      <p id="auth-modal-notice" class="auth-modal-notice hidden"></p>
+
+      <form id="auth-modal-form" class="auth-form" data-mode="login">
+        <div>
+          <label for="auth-email">Email</label>
+          <input type="email" id="auth-email" name="email" required>
+        </div>
+        <div>
+          <label for="auth-password">Password</label>
+          <input type="password" id="auth-password" name="password" required minlength="6">
+        </div>
+        <button type="submit" id="auth-modal-submit" class="btn btn-full">Log In</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="js/order-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+</body>
+</html>

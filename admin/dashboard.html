@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>II Pétales - Admin Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-admin-page="dashboard">
+
+  <nav id="admin-sidebar" class="admin-sidebar">
+    <div class="admin-login-brand">
+      <span class="admin-login-logo">II Pétales</span>
+      <span class="admin-login-tag">Admin</span>
+    </div>
+    <ul class="admin-sidebar-links">
+      <li><a href="dashboard.html" data-page="dashboard">Dashboard</a></li>
+      <li><a href="orders.html" data-page="orders">Orders</a></li>
+      <li><a href="activity.html" data-page="activity">Activity</a></li>
+    </ul>
+    <button type="button" id="admin-logout-btn" class="btn-secondary admin-sidebar-logout">Log Out</button>
+  </nav>
+
+  <main class="admin-main">
+    <div class="admin-container">
+
+      <h1 class="admin-page-title">Dashboard</h1>
+
+      <p id="dashboard-loading" class="orders-status-message">Loading dashboard...</p>
+      <p id="dashboard-error" class="checkout-error hidden"></p>
+
+      <div id="dashboard-stats" class="dashboard-stats hidden">
+        <div class="stat-card">
+          <span class="stat-label">Total Orders</span>
+          <span class="stat-value" id="stat-total-orders">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Pending</span>
+          <span class="stat-value" id="stat-pending">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Delivered</span>
+          <span class="stat-value" id="stat-delivered">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Total Revenue</span>
+          <span class="stat-value" id="stat-revenue">$0.00</span>
+        </div>
+      </div>
+
+      <section id="dashboard-recent-section" class="dashboard-recent hidden">
+        <h2>Recent Orders</h2>
+        <p id="dashboard-recent-empty" class="orders-status-message hidden">No orders yet.</p>
+        <ul class="recent-orders-list" id="recent-orders-list"></ul>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="../js/order-data.js" defer></script>
+  <script src="../js/admin.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>II Pétales - Admin Login Activity</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-admin-page="activity">
+
+  <nav id="admin-sidebar" class="admin-sidebar">
+    <div class="admin-login-brand">
+      <span class="admin-login-logo">II Pétales</span>
+      <span class="admin-login-tag">Admin</span>
+    </div>
+    <ul class="admin-sidebar-links">
+      <li><a href="dashboard.html" data-page="dashboard">Dashboard</a></li>
+      <li><a href="orders.html" data-page="orders">Orders</a></li>
+      <li><a href="activity.html" data-page="activity">Activity</a></li>
+    </ul>
+    <button type="button" id="admin-logout-btn" class="btn-secondary admin-sidebar-logout">Log Out</button>
+  </nav>
+
+  <main class="admin-main">
+    <div class="admin-container">
+
+      <h1 class="admin-page-title">Login Activity</h1>
+
+      <section id="login-activity-section" class="dashboard-recent hidden">
+        <h2>Recent Login Attempts</h2>
+        <p id="login-activity-error" class="checkout-error hidden"></p>
+        <p id="login-activity-empty" class="orders-status-message hidden">No login attempts yet.</p>
+        <ul class="login-activity-list" id="login-activity-list"></ul>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="../js/order-data.js" defer></script>
+  <script src="../js/admin.js" defer></script>
+</body>
+</html>
